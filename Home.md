@@ -1,4 +1,4 @@
-1. One Input mqtt channel is used by all devices. Also, one output channel is the same for all communication.
+1. One Input mqtt channel is used by all devices. Also, output channel is the same for all communication.
 1. All commands result in status response.
 
 Status message
